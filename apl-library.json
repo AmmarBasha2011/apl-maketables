@@ -1,0 +1,20 @@
+{
+  "name": "maketables",
+  "package": "maketables",
+  "version": "1.0.0",
+  "title": "مكتبة maketables — مكتبة maketables للغة APL للغة APL",
+  "description": "مكتبة maketables للغة APL. كلمات عربية للغة APL تلف حزمة maketables.",
+  "entry": "maketables_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "maketables"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "maketables"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-maketables"
+}
