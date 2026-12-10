@@ -3,7 +3,7 @@
  "package": "maketables",
  "version": "1.0.0",
  "title": "مكتبة maketables للغة APL",
- "description": "مكتبة maketables للغة APL. كلمات عربية للغة APL تلف حزمة maketables.",
+ "description": "جداول جاهزة للنشر من نتائج الانحدار بأسماء عربية: تنسيق الجداول واستخراج النتائج.",
  "entry": "maketables_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
